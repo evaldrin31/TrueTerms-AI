@@ -138,7 +138,6 @@ export default async function DashboardPage() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 <FinancialHealthGauge
                   score={analysisResult.financialHealthScore.score}
-                  grade={analysisResult.financialHealthScore.grade}
                   description={analysisResult.financialHealthScore.reasons}
                 />
                 <FutureSavingsCard futureSavings={analysisResult.futureSavingsEstimate} />

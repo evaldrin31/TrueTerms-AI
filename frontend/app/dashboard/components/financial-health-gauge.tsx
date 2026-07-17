@@ -7,11 +7,10 @@ import { getScoreColor, getScoreLabel } from "@/data/mockDashboard";
 
 interface FinancialHealthGaugeProps {
   score: number;
-  grade: string;
   description: string[];
 }
 
-export function FinancialHealthGauge({ score, grade, description }: FinancialHealthGaugeProps) {
+export function FinancialHealthGauge({ score, description }: FinancialHealthGaugeProps) {
   const label = getScoreLabel(score);
   const colors = getScoreColor(score);
 

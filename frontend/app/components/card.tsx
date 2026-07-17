@@ -12,9 +12,9 @@ export function Card({
   ...props
 }: CardProps) {
   const variants = {
-    default: "bg-card shadow-md",
-    outlined: "bg-card border border-border",
-    elevated: "bg-card shadow-lg",
+    default: "bg-card shadow-sm border border-border-subtle transition-shadow hover:shadow-lg",
+    outlined: "bg-card border border-border transition-colors hover:border-accent",
+    elevated: "bg-card shadow-lg border border-border-subtle",
   };
 
   return (
