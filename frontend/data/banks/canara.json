@@ -1,0 +1,15 @@
+{
+  "bankName": "Canara Bank",
+  "officialWebsite": "https://www.canarabank.com",
+  "loanProducts": ["Home Loan", "Personal Loan", "Vehicle Loan", "Education Loan", "Business Loan"],
+  "interestRateRange": "7.70% - 10.70%",
+  "processingFeePolicy": "Processing fee between 0.30% - 0.90% of loan amount",
+  "foreclosurePolicy": "Foreclosure charges up to 2% of outstanding principal",
+  "prepaymentPolicy": "Pre‑payment penalty of 1% if within 1 year, otherwise none",
+  "documentationCharges": "Typically ₹2,000 - ₹5,000",
+  "insuranceInformation": "Mandatory loan insurance at 0.15% of loan amount",
+  "specialBenefits": ["Interest rate discount for women borrowers", "Reduced processing fee for salaried employees"],
+  "importantNotes": "Rates may vary based on credit profile and LTV",
+  "lastUpdated": "2026-07-10",
+  "sourceType": "Official website"
+}

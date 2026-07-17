@@ -1,0 +1,15 @@
+{
+  "bankName": "Indian Overseas Bank",
+  "officialWebsite": "https://www.iob.in",
+  "loanProducts": ["Home Loan", "Personal Loan", "Vehicle Loan", "Education Loan", "Business Loan"],
+  "interestRateRange": "7.70% - 11.00%",
+  "processingFeePolicy": "Processing fee between 0.35% - 0.90% of loan amount",
+  "foreclosurePolicy": "Foreclosure charges up to 2% of outstanding principal",
+  "prepaymentPolicy": "Pre‑payment penalty of 1% within 1 year, otherwise none",
+  "documentationCharges": "Typically ₹3,000 - ₹7,000",
+  "insuranceInformation": "Mandatory loan insurance at 0.16% of loan amount",
+  "specialBenefits": ["Interest rate discount for women borrowers", "Reduced processing fee for salaried employees"],
+  "importantNotes": "Rates vary based on LTV and borrower credit profile",
+  "lastUpdated": "2026-07-10",
+  "sourceType": "Official website"
+}

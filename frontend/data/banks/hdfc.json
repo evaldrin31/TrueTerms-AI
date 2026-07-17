@@ -1,0 +1,15 @@
+{
+  "bankName": "HDFC Bank",
+  "officialWebsite": "https://www.hdfcbank.com",
+  "loanProducts": ["Home Loan", "Personal Loan", "Vehicle Loan", "Education Loan", "Business Loan"],
+  "interestRateRange": "7.00% - 10.50%",
+  "processingFeePolicy": "0.30% - 0.75% of loan amount",
+  "foreclosurePolicy": "Foreclosure charges up to 1.5% of outstanding principal",
+  "prepaymentPolicy": "Pre‑payment penalty of 1% within 1 year, none thereafter",
+  "documentationCharges": "Typically ₹2,500 - ₹5,000",
+  "insuranceInformation": "Mandatory loan insurance at 0.2% of loan amount",
+  "specialBenefits": ["Interest rate discount for women borrowers", "Reduced processing fee for salaried employees"],
+  "importantNotes": "Rates may vary based on LTV and borrower profile",
+  "lastUpdated": "2026-07-10",
+  "sourceType": "Official website"
+}

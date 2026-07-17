@@ -1,0 +1,15 @@
+{
+  "bankName": "ICICI Bank",
+  "officialWebsite": "https://www.icicibank.com",
+  "loanProducts": ["Home Loan", "Personal Loan", "Vehicle Loan", "Education Loan", "Business Loan"],
+  "interestRateRange": "7.45% - 10.50%",
+  "processingFeePolicy": "0.30% - 0.75% of loan amount",
+  "foreclosurePolicy": "Foreclosure charges up to 2% of outstanding principal",
+  "prepaymentPolicy": "Pre‑payment penalty of 1% if within 1 year, otherwise none",
+  "documentationCharges": "Varies based on loan type, typically up to ₹5,000",
+  "insuranceInformation": "Mandatory loan insurance at 0.2% of loan amount",
+  "specialBenefits": ["Interest rate discount for women borrowers", "Reduced processing fee for salaried employees"],
+  "importantNotes": "Rates may vary based on LTV and borrower profile",
+  "lastUpdated": "2026-07-10",
+  "sourceType": "Official website"
+}

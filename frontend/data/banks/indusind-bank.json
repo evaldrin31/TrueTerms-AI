@@ -1,0 +1,15 @@
+{
+  "bankName": "IndusInd Bank",
+  "officialWebsite": "https://www.indusind.com",
+  "loanProducts": ["Home Loan", "Personal Loan", "Vehicle Loan", "Education Loan", "Business Loan"],
+  "interestRateRange": "7.55% - 10.90%",
+  "processingFeePolicy": "Processing fee between 0.30% - 0.85% of loan amount",
+  "foreclosurePolicy": "Foreclosure charges up to 1.8% of outstanding principal",
+  "prepaymentPolicy": "Pre‑payment penalty of 0.5% if within 1 year, otherwise none",
+  "documentationCharges": "Typically ₹2,500 - ₹5,500",
+  "insuranceInformation": "Mandatory loan insurance at 0.15% of loan amount",
+  "specialBenefits": ["Interest rate discount for women borrowers", "Reduced processing fee for salaried employees"],
+  "importantNotes": "Rates vary based on LTV and borrower profile",
+  "lastUpdated": "2026-07-10",
+  "sourceType": "Official website"
+}
