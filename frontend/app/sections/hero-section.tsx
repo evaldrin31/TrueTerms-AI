@@ -7,7 +7,7 @@ import { Card, CardContent } from "../components/card";
 import { useTranslation } from "@/lib/i18n";
 import { FileText, AlertCircle, CheckCircle, ArrowRight } from "lucide-react";
 
-function DashboardIllustration({ t }: { t: (key: string) => string }) {
+function DashboardIllustration({ t }: { t: (key: string, params?: Record<string, string | number>) => string }) {
   return (
     <div className="relative w-full max-w-lg mx-auto">
       <Card className="bg-card shadow-xl border border-border">
@@ -18,31 +18,31 @@ function DashboardIllustration({ t }: { t: (key: string) => string }) {
                 <FileText className="h-5 w-5 text-primary" />
               </div>
               <div>
-                <p className="text-sm font-medium text-text-primary">Loan Agreement.pdf</p>
-                <p className="text-xs text-text-muted">{t("Uploaded 2 mins ago")}</p>
+                <p className="text-sm font-medium text-text-primary">{t("hero.illustration.fileName")}</p>
+                <p className="text-xs text-text-muted">{t("hero.illustration.uploadedTime")}</p>
               </div>
             </div>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-status-green/10 text-status-green">
               <CheckCircle className="h-3 w-3" />
-              {t("Analyzed")}
+              {t("hero.illustration.status")}
             </span>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
             <div className="p-3 bg-background rounded-lg border border-border-subtle">
-              <p className="text-xs text-text-tertiary mb-1">{t("Loan Amount")}</p>
+              <p className="text-xs text-text-tertiary mb-1">{t("hero.illustration.loanAmount")}</p>
               <p className="text-lg font-semibold text-text-primary">₹ 15,00,000</p>
             </div>
             <div className="p-3 bg-background rounded-lg border border-border-subtle">
-              <p className="text-xs text-text-tertiary mb-1">{t("Interest Rate")}</p>
+              <p className="text-xs text-text-tertiary mb-1">{t("hero.illustration.interestRate")}</p>
               <p className="text-lg font-semibold text-text-primary">10.5%</p>
             </div>
             <div className="p-3 bg-background rounded-lg border border-border-subtle">
-              <p className="text-xs text-text-tertiary mb-1">{t("Tenure")}</p>
+              <p className="text-xs text-text-tertiary mb-1">{t("hero.illustration.tenure")}</p>
               <p className="text-lg font-semibold text-text-primary">5 Years</p>
             </div>
             <div className="p-3 bg-background rounded-lg border border-border-subtle">
-              <p className="text-xs text-text-tertiary mb-1">{t("EMI")}</p>
+              <p className="text-xs text-text-tertiary mb-1">{t("hero.illustration.emi")}</p>
               <p className="text-lg font-semibold text-text-primary">₹ 32,250</p>
             </div>
           </div>
@@ -53,26 +53,26 @@ function DashboardIllustration({ t }: { t: (key: string) => string }) {
                 <span className="text-accent font-bold text-sm">85</span>
               </div>
               <div>
-                <p className="text-sm font-medium text-text-primary">{t("Loan Health Score")}</p>
-                <p className="text-xs text-text-secondary mt-0.5">{t("Good terms with minor concerns")}</p>
+                <p className="text-sm font-medium text-text-primary">{t("hero.illustration.loanHealthScore")}</p>
+                <p className="text-xs text-text-secondary mt-0.5">{t("hero.illustration.goodTerms")}</p>
               </div>
             </div>
           </div>
 
           <div className="space-y-2">
-            <p className="text-xs font-medium text-text-tertiary uppercase tracking-wider">{t("Key Findings")}</p>
+            <p className="text-xs font-medium text-text-tertiary uppercase tracking-wider">{t("hero.illustration.keyFindings")}</p>
             <div className="space-y-2">
               <div className="flex items-start gap-2 p-2 rounded-md bg-status-green/5 border border-status-green/20">
                 <CheckCircle className="h-4 w-4 text-status-green flex-shrink-0 mt-0.5" />
-                <p className="text-xs text-text-secondary">{t("Competitive interest rate within market range")}</p>
+                <p className="text-xs text-text-secondary">{t("hero.illustration.competitiveRate")}</p>
               </div>
               <div className="flex items-start gap-2 p-2 rounded-md bg-status-amber/5 border border-status-amber/20">
                 <AlertCircle className="h-4 w-4 text-status-amber flex-shrink-0 mt-0.5" />
-                <p className="text-xs text-text-secondary">{t("Prepayment charges applicable after 1 year")}</p>
+                <p className="text-xs text-text-secondary">{t("hero.illustration.prepaymentCharges")}</p>
               </div>
               <div className="flex items-start gap-2 p-2 rounded-md bg-status-green/5 border border-status-green/20">
                 <CheckCircle className="h-4 w-4 text-status-green flex-shrink-0 mt-0.5" />
-                <p className="text-xs text-text-secondary">{t("No hidden processing fees detected")}</p>
+                <p className="text-xs text-text-secondary">{t("hero.illustration.noHiddenFees")}</p>
               </div>
             </div>
           </div>
@@ -98,24 +98,23 @@ export function HeroSection() {
                 id="hero-heading"
                 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-text-primary leading-tight"
               >
-                {t("Know the True Cost Before You Sign.")}
+                {t("hero.title")}
               </h1>
               <p className="text-base sm:text-lg text-text-secondary max-w-xl leading-relaxed">
-                {t("Upload your loan agreement and receive a structured analysis that explains costs, risks, and important clauses in simple language to help you make informed decisions.")}
-
+                {t("hero.description")}
               </p>
             </div>
 
             <div className="flex flex-wrap gap-4">
               <Link href="/upload">
                 <Button size="lg" className="group">
-                  {t("Analyze Loan")}
+                  {t("hero.analyzeLoan")}
                   <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Button>
               </Link>
               <a href="#about" className="inline-block">
                 <Button variant="secondary" size="lg">
-                  {t("Learn More")}
+                  {t("hero.learnMore")}
                 </Button>
               </a>
             </div>
@@ -123,15 +122,15 @@ export function HeroSection() {
             <div className="flex items-center gap-6 text-sm text-text-tertiary">
               <div className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-status-green" />
-                <span>{t("Free Analysis")}</span>
+                <span>{t("hero.freeAnalysis")}</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-status-green" />
-                <span>{t("Secure & Private")}</span>
+                <span>{t("hero.securePrivate")}</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-status-green" />
-                <span>{t("Instant Results")}</span>
+                <span>{t("hero.instantResults")}</span>
               </div>
             </div>
           </div>

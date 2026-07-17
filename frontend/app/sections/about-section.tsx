@@ -11,16 +11,16 @@ export function AboutSection() {
       <Container>
         <div className="text-center mb-12">
           <h2 id="about-heading" className="text-2xl sm:text-3xl font-semibold tracking-tight text-text-primary">
-            {t("About TrueTerms AI")}
+            {t("about.title")}
           </h2>
           <p className="mt-4 text-text-secondary max-w-2xl mx-auto">
-            {t("TrueTerms AI is an AI-powered platform that helps you understand loan agreements before signing. We combine advanced AI analysis with a premium banking aesthetic to provide clear, actionable insights.")}
+            {t("about.description1")}
           </p>
         </div>
         <Card className="max-w-3xl mx-auto">
           <CardContent className="p-6">
             <p className="text-text-secondary">
-              {t("Our mission is to empower borrowers with transparency, helping them make informed decisions and negotiate better terms. All processing happens securely in your browser without storing data on our servers.")}
+              {t("about.description2")}
             </p>
           </CardContent>
         </Card>

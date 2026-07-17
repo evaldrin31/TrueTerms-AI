@@ -1,0 +1,508 @@
+{
+  "metadata": {
+    "title": "",
+    "description": ""
+  },
+  "brand": {
+    "name": "",
+    "logoText": "",
+    "fullName": ""
+  },
+  "navigation": {
+    "home": "",
+    "features": "",
+    "howItWorks": "",
+    "about": "",
+    "upload": "",
+    "dashboard": "",
+    "processing": "",
+    "terms": "",
+    "privacy": "",
+    "contact": "",
+    "mainNav": "",
+    "mobileNav": "",
+    "toggleMenu": "",
+    "backToUpload": ""
+  },
+  "language": {
+    "english": "",
+    "hindi": "",
+    "tamil": "",
+    "telugu": "",
+    "kannada": "",
+    "malayalam": "",
+    "marathi": "",
+    "gujarati": "",
+    "bengali": "",
+    "punjabi": "",
+    "odia": "",
+    "assamese": "",
+    "urdu": "",
+    "sanskrit": "",
+    "konkani": "",
+    "manipuri": "",
+    "bodo": "",
+    "santali": "",
+    "dogri": "",
+    "kashmiri": "",
+    "maithili": "",
+    "nepali": "",
+    "selectLanguage": "",
+    "switchTo": ""
+  },
+  "auth": {
+    "signIn": "",
+    "signUp": "",
+    "signOut": "",
+    "forgotPassword": "",
+    "resetPassword": "",
+    "sendResetLink": "",
+    "backToSignIn": "",
+    "noAccount": "",
+    "haveAccount": "",
+    "placeholder": ""
+  },
+  "hero": {
+    "title": "",
+    "description": "",
+    "analyzeLoan": "",
+    "learnMore": "",
+    "freeAnalysis": "",
+    "securePrivate": "",
+    "instantResults": "",
+    "illustration": {
+      "fileName": "",
+      "uploadedTime": "",
+      "status": "",
+      "loanAmount": "",
+      "interestRate": "",
+      "tenure": "",
+      "emi": "",
+      "loanHealthScore": "",
+      "goodTerms": "",
+      "keyFindings": ""
+    }
+  },
+  "features": {
+    "sectionTitle": "",
+    "sectionSubtitle": "",
+    "comprehensiveAnalysis": "",
+    "analysisDescription": "",
+    "executiveSummary": {
+      "title": "",
+      "description": "",
+      "highlights": []
+    },
+    "loanHealthScore": {
+      "title": "",
+      "description": "",
+      "highlights": []
+    },
+    "trueCostCalculator": {
+      "title": "",
+      "description": "",
+      "highlights": []
+    },
+    "riskAnalysis": {
+      "title": "",
+      "description": "",
+      "highlights": []
+    },
+    "recommendation": {
+      "title": "",
+      "description": "",
+      "highlights": []
+    }
+  },
+  "howItWorks": {
+    "title": "",
+    "subtitle": "",
+    "steps": {
+      "upload": {
+        "title": "",
+        "description": ""
+      },
+      "extract": {
+        "title": "",
+        "description": ""
+      },
+      "analyze": {
+        "title": "",
+        "description": ""
+      },
+      "decide": {
+        "title": "",
+        "description": ""
+      }
+    }
+  },
+  "trust": {
+    "sectionTitle": "",
+    "sectionSubtitle": "",
+    "transparentAnalysis": {
+      "title": "",
+      "description": ""
+    },
+    "explainableInsights": {
+      "title": "",
+      "description": ""
+    },
+    "privacyFirst": {
+      "title": "",
+      "description": ""
+    }
+  },
+  "about": {
+    "title": "",
+    "description1": "",
+    "description2": ""
+  },
+  "upload": {
+    "pageTitle": "",
+    "pageDescription": "",
+    "acceptedDocuments": "",
+    "documentTypes": {
+      "homeLoan": "",
+      "vehicleLoan": "",
+      "creditCard": "",
+      "educationLoan": "",
+      "businessLoan": "",
+      "personalLoan": ""
+    },
+    "securityFeatures": {
+      "secureProcessing": {
+        "title": "",
+        "description": ""
+      },
+      "privacyFirst": {
+        "title": "",
+        "description": ""
+      },
+      "noStorage": {
+        "title": "",
+        "description": ""
+      }
+    },
+    "dropzone": {
+      "dragActive": "",
+      "dragIdle": "",
+      "or": "",
+      "browseFiles": "",
+      "pdfOnly": "",
+      "maxSize": "",
+      "fileSizeError": "",
+      "fileTypeError": ""
+    },
+    "fileSelected": {
+      "remove": "",
+      "analyze": ""
+    },
+    "uploading": {
+      "title": "",
+      "progress": ""
+    },
+    "analyzing": {
+      "title": "",
+      "description": "",
+      "patience": ""
+    },
+    "success": {
+      "title": "",
+      "message": "",
+      "redirecting": ""
+    },
+    "error": {
+      "title": "",
+      "tryAgain": ""
+    },
+    "demo": {
+      "title": "",
+      "description": "",
+      "button": ""
+    },
+    "recentAnalyses": "",
+    "viewAnalysis": "",
+    "securityAndPrivacy": ""
+  },
+  "processing": {
+    "pageTitle": "",
+    "headerTitle": "",
+    "headerSubtitle": "",
+    "progressLabel": "",
+    "currentStep": "",
+    "secureProcessing": "",
+    "completion": {
+      "title": "",
+      "description": "",
+      "viewReport": "",
+      "redirectMessage": ""
+    },
+    "error": {
+      "title": "",
+      "message": "",
+      "tryAgain": "",
+      "backToUpload": ""
+    },
+    "localProcessing": {
+      "title": "",
+      "description": ""
+    },
+    "timeRemaining": "",
+    "steps": {
+      "readingDocument": {
+        "title": "",
+        "description": ""
+      },
+      "detectingLoanType": {
+        "title": "",
+        "description": ""
+      },
+      "extractingFinancialInfo": {
+        "title": "",
+        "description": ""
+      },
+      "identifyingHiddenCharges": {
+        "title": "",
+        "description": ""
+      },
+      "calculatingApr": {
+        "title": "",
+        "description": ""
+      },
+      "computingHealthScore": {
+        "title": "",
+        "description": ""
+      },
+      "generatingRiskAnalysis": {
+        "title": "",
+        "description": ""
+      },
+      "preparingRecommendation": {
+        "title": "",
+        "description": ""
+      },
+      "finalizingReport": {
+        "title": "",
+        "description": ""
+      }
+    }
+  },
+  "dashboard": {
+    "pageTitle": "",
+    "downloadReport": "",
+    "share": "",
+    "newAnalysis": "",
+    "loanHealth": {
+      "title": "",
+      "scoreLabel": "",
+      "excellent": "",
+      "good": "",
+      "fair": "",
+      "poor": "",
+      "lowRisk": "",
+      "mediumRisk": "",
+      "highRisk": ""
+    },
+    "recommendation": {
+      "title": "",
+      "proceed": "",
+      "negotiate": "",
+      "avoid": "",
+      "review": "",
+      "proceedDescription": "",
+      "negotiateDescription": "",
+      "avoidDescription": "",
+      "reviewDescription": ""
+    },
+    "loanOverview": {
+      "title": "",
+      "loanAmount": "",
+      "interestRate": "",
+      "apr": "",
+      "tenure": "",
+      "emi": "",
+      "processingFee": "",
+      "insurance": "",
+      "months": "",
+      "years": ""
+    },
+    "trueCost": {
+      "title": "",
+      "principal": "",
+      "interest": "",
+      "fees": "",
+      "insurance": "",
+      "totalRepayment": "",
+      "interestBreakdown": ""
+    },
+    "hiddenCharges": {
+      "title": "",
+      "description": "",
+      "highSeverity": "",
+      "mediumSeverity": "",
+      "lowSeverity": ""
+    },
+    "riskAnalysis": {
+      "title": "",
+      "financial": "",
+      "legal": "",
+      "flexibility": "",
+      "transparency": "",
+      "description": ""
+    },
+    "aiInsights": {
+      "title": "",
+      "executiveSummary": "",
+      "positiveHighlights": "",
+      "thingsToWatch": "",
+      "hiddenChargesExplained": "",
+      "suggestedQuestions": "",
+      "confidence": "",
+      "highConfidence": "",
+      "mediumConfidence": "",
+      "lowConfidence": ""
+    },
+    "negotiation": {
+      "title": "",
+      "priority": {
+        "high": "",
+        "medium": "",
+        "low": ""
+      },
+      "script": "",
+      "expectedOutcome": "",
+      "questionsToAsk": ""
+    },
+    "bankComparison": {
+      "title": "",
+      "bestMatch": "",
+      "interestRate": "",
+      "processingFee": "",
+      "overallScore": "",
+      "yourLoan": "",
+      "comparedToMarket": ""
+    },
+    "recommendedBanks": {
+      "title": "",
+      "topAlternatives": ""
+    },
+    "comparisonTable": {
+      "title": "",
+      "bank": "",
+      "interestRate": "",
+      "processingFee": "",
+      "features": "",
+      "score": ""
+    },
+    "financialHealth": {
+      "title": "",
+      "description": ""
+    },
+    "futureSavings": {
+      "title": "",
+      "description": ""
+    },
+    "actionPlan": {
+      "title": "",
+      "immediate": "",
+      "shortTerm": "",
+      "longTerm": ""
+    },
+    "personalizedAnalysis": {
+      "title": "",
+      "monthlyPayment": "",
+      "debtToIncome": "",
+      "affordability": "",
+      "cashFlow": "",
+      "prepaymentOptions": ""
+    },
+    "insightsSidebar": {
+      "quickFacts": "",
+      "keyObservations": "",
+      "positive": "",
+      "concern": "",
+      "neutral": "",
+      "documentsProcessed": "",
+      "confidenceScore": ""
+    }
+  },
+  "footer": {
+    "copyright": "",
+    "tagline": "",
+    "links": {
+      "terms": "",
+      "privacy": "",
+      "contact": ""
+    }
+  },
+  "accessibility": {
+    "switchToLight": "",
+    "switchToDark": "",
+    "decreaseFontSize": "",
+    "resetFontSize": "",
+    "increaseFontSize": "",
+    "fileUploadArea": "",
+    "chooseFile": ""
+  },
+  "common": {
+    "loading": "",
+    "error": "",
+    "success": "",
+    "cancel": "",
+    "save": "",
+    "edit": "",
+    "delete": "",
+    "close": "",
+    "open": "",
+    "next": "",
+    "previous": "",
+    "submit": "",
+    "continue": "",
+    "back": "",
+    "skip": "",
+    "done": "",
+    "view": "",
+    "download": "",
+    "share": "",
+    "copy": "",
+    "copied": "",
+    "retry": "",
+    "tryAgain": "",
+    "learnMore": "",
+    "readMore": "",
+    "showMore": "",
+    "showLess": "",
+    "expand": "",
+    "collapse": ""
+  },
+  "currency": {
+    "inr": "",
+    "format": ""
+  },
+  "time": {
+    "justNow": "",
+    "minutesAgo": "",
+    "hoursAgo": "",
+    "daysAgo": "",
+    "weeksAgo": "",
+    "monthsAgo": "",
+    "yearsAgo": ""
+  },
+  "validation": {
+    "required": "",
+    "email": "",
+    "minLength": "",
+    "maxLength": "",
+    "passwordMismatch": "",
+    "invalidFile": "",
+    "fileTooLarge": ""
+  },
+  "errors": {
+    "generic": "",
+    "network": "",
+    "server": "",
+    "notFound": "",
+    "unauthorized": "",
+    "forbidden": ""
+  }
+}
