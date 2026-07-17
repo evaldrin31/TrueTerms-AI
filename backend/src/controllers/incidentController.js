@@ -50,10 +50,7 @@ exports.dispatchAmbulance = async (req, res) => {
     await incident.save();
 
     // Emit real-time update via socket.io (assuming io is attached to req.app)
-    const io = req.app.get('io');
-    if (io) {
-      io.emit('dispatch', { incidentId, ambulanceId: nearest._id });
-    }
+    // Real-time dispatch events via socket.io are omitted in the Vercel serverless deployment.
 
     res.json({ incident, ambulance: nearest });
   } catch (err) {
